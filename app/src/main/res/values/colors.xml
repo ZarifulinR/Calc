@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="clear_button_bg">#F77B83</color>
+    <color name="ripple_clear_button_bg">#ba1926</color>
+
+    <color name="equal_button_bg">#a0f580</color>
+    <color name="ripple_equal_button_bg">#65ff00</color>
+
+    <color name="symbol_button_bg">#f9d79a</color>
+    <color name="ripple_symbol_button_bg">#ffc444</color>
+
+    <color name="number_button_bg">#21313e</color>
+    <color name="ripple_number_button_bg">#ff9c9c</color>
+
+</resources>
